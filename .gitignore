@@ -1,1 +1,7 @@
-
+# .gitignore
+data/
+*.bin
+*.safetensors
+*.pt
+__pycache__/
+.env
